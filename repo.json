@@ -1,0 +1,7 @@
+{
+  "name": "AbleDrama",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://plugins.abledrama.site/plugins.json"
+  ]
+}
