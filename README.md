@@ -24,7 +24,7 @@ Official instructions: [CloudStream Getting Started](https://recloudstream.githu
 3. Paste the repository address:
 
    ```text
-   https://raw.githubusercontent.com/msujoy149/Drama-Varce/main/repo.json
+   https://raw.githubusercontent.com/msujoy149/Drama-Verse/main/repo.json
    ```
 
 4. Confirm **Add Repository**.
