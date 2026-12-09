@@ -1,7 +1,0 @@
-{
-  "name": "DramaVerse",
-  "manifestVersion": 1,
-  "pluginLists": [
-    "https://raw.githubusercontent.com/msujoy149/Drama-Varce/builds/plugins.json"
-  ]
-}
