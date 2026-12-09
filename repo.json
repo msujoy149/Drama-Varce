@@ -1,7 +1,7 @@
 {
-  "name": "AbleDrama",
+  "name": "DramaVerse",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://plugins.abledrama.site/plugins.json"
+    "https://raw.githubusercontent.com/msujoy149/Drama-Varce/builds/plugins.json"
   ]
 }
