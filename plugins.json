@@ -1,9 +1,9 @@
 [
   {
-    "fileHash": "sha256-7a1824174961ff68ac44ced6704de01eedd90bacc750053db3571b73d72f5125",
+    "fileHash": "sha256-c830d94e5441b436bf61c285e278a89b2513b8f2afe22d7f82d66bd3c56df320",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/msujoy149/Drama-Verse",
-    "fileSize": 157227,
+    "fileSize": 157334,
     "status": 1,
     "language": "hi",
     "authors": [
@@ -14,7 +14,7 @@
       "TvSeries",
       "Anime"
     ],
-    "version": 67,
+    "version": 68,
     "internalName": "moviebox",
     "description": "MovieBox provider",
     "url": "https://raw.githubusercontent.com/msujoy149/Drama-Verse/builds/moviebox.cs3",
