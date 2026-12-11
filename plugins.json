@@ -22,7 +22,7 @@
   },
   {
     "jarFileSize": 875448,
-    "fileHash": "sha256-8a34a09563170c9f530e078cae2d033100f364b9e480a10336abec9b212714d4",
+    "fileHash": "sha256-1a615a2d23c25248bae94f0faa8726be64dd8fe5128ae6dfd11340d7df6eed4e",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/msujoy149/Drama-Verse",
     "fileSize": 153019,
@@ -36,7 +36,7 @@
       "Live",
       "TvSeries"
     ],
-    "version": 3,
+    "version": 4,
     "internalName": "youtube",
     "jarUrl": "https://raw.githubusercontent.com/msujoy149/Drama-Verse/builds/youtube.jar",
     "description": "YouTube provider",
