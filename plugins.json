@@ -1,11 +1,11 @@
 [
   {
-    "fileHash": "sha256-3bd82a26e56fde20945ebabe62afbfcad903d3dc9d95edf09760f15ad4f07dc0",
+    "fileHash": "sha256-15c4ca4df8ff1d0cec8805188b3eb9942169f528451628b6b0aafa85a07dbb2c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/msujoy149/Drama-Verse",
-    "fileSize": 96113,
+    "fileSize": 198911,
     "status": 1,
-    "language": "ta",
+    "language": "en",
     "authors": [
       "NivinCNC",
       "AbleDrama"
@@ -14,20 +14,20 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 76,
+    "version": 77,
     "internalName": "moviebox",
     "description": "Multi Language Movies and Series Provider",
     "url": "https://raw.githubusercontent.com/msujoy149/Drama-Verse/builds/moviebox.cs3",
-    "name": "MovieBox"
+    "name": "moviebox"
   },
   {
     "jarFileSize": 846988,
-    "fileHash": "sha256-007054c035d30771619350cfdc0620b787e8721d66b9566d687a179adcb693c5",
+    "fileHash": "sha256-16a20b562db5700e2e18070742889061dbe23fff038f39102ea28932f252db27",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/msujoy149/Drama-Verse",
-    "fileSize": 149996,
+    "fileSize": 149998,
     "status": 1,
-    "language": "hi",
+    "language": "en",
     "authors": [
       "AbleDrama"
     ],
@@ -36,12 +36,12 @@
       "Live",
       "TvSeries"
     ],
-    "version": 2,
+    "version": 3,
     "internalName": "youtube",
     "jarUrl": "https://raw.githubusercontent.com/msujoy149/Drama-Verse/builds/youtube.jar",
     "description": "YouTube provider",
     "url": "https://raw.githubusercontent.com/msujoy149/Drama-Verse/builds/youtube.cs3",
     "name": "youtube",
-    "jarHash": "sha256-22a31e539729935865b8021b08da7ec85ebcfb691c9aad96f8f94fdb1f9c9594"
+    "jarHash": "sha256-b97f64b4ec47006f87cf102e52f0ed735e89cbacbf9229c68fe127d1523f76b2"
   }
 ]
