@@ -1,9 +1,10 @@
 [
   {
-    "fileHash": "sha256-15c4ca4df8ff1d0cec8805188b3eb9942169f528451628b6b0aafa85a07dbb2c",
+    "iconUrl": "https://pacdn.aoneroom.com/image/2025/10/21/c89e59a2c4f89f962d1fc2ab7b8e1f6e.png",
+    "fileHash": "sha256-1b5b6f9325474d527dadfa9ec9ebc44f9ffa205890ffa67d60440270f4f98115",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/msujoy149/Drama-Verse",
-    "fileSize": 198911,
+    "fileSize": 206205,
     "status": 1,
     "language": "en",
     "authors": [
@@ -14,15 +15,16 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 77,
+    "version": 78,
     "internalName": "moviebox",
     "description": "Multi Language Movies and Series Provider",
     "url": "https://raw.githubusercontent.com/msujoy149/Drama-Verse/builds/moviebox.cs3",
     "name": "moviebox"
   },
   {
+    "iconUrl": "https://www.youtube.com/s/desktop/cb518cf3/img/favicon_144x144.png",
     "jarFileSize": 875448,
-    "fileHash": "sha256-1a615a2d23c25248bae94f0faa8726be64dd8fe5128ae6dfd11340d7df6eed4e",
+    "fileHash": "sha256-bcbcb0a69f22c6c7fc79609151720d326667c019909169bee72c028b428f4819",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/msujoy149/Drama-Verse",
     "fileSize": 153019,
@@ -36,7 +38,7 @@
       "Live",
       "TvSeries"
     ],
-    "version": 4,
+    "version": 5,
     "internalName": "youtube",
     "jarUrl": "https://raw.githubusercontent.com/msujoy149/Drama-Verse/builds/youtube.jar",
     "description": "YouTube provider",
