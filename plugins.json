@@ -1,24 +1,24 @@
 [
   {
-    "fileHash": "sha256-49c6a077f6a38942249eda8af8cb02d257a80cc4ab7f084c0a81625505d356b0",
+    "fileHash": "sha256-3bd82a26e56fde20945ebabe62afbfcad903d3dc9d95edf09760f15ad4f07dc0",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/msujoy149/Drama-Verse",
-    "fileSize": 198931,
+    "fileSize": 96113,
     "status": 1,
-    "language": "hi",
+    "language": "ta",
     "authors": [
+      "NivinCNC",
       "AbleDrama"
     ],
     "tvTypes": [
       "Movie",
-      "TvSeries",
-      "Anime"
+      "TvSeries"
     ],
-    "version": 75,
+    "version": 76,
     "internalName": "moviebox",
-    "description": "MovieBox provider",
+    "description": "Multi Language Movies and Series Provider",
     "url": "https://raw.githubusercontent.com/msujoy149/Drama-Verse/builds/moviebox.cs3",
-    "name": "moviebox"
+    "name": "MovieBox"
   },
   {
     "jarFileSize": 846979,
