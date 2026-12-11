@@ -21,11 +21,11 @@
     "name": "moviebox"
   },
   {
-    "jarFileSize": 846988,
-    "fileHash": "sha256-16a20b562db5700e2e18070742889061dbe23fff038f39102ea28932f252db27",
+    "jarFileSize": 875448,
+    "fileHash": "sha256-8a34a09563170c9f530e078cae2d033100f364b9e480a10336abec9b212714d4",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/msujoy149/Drama-Verse",
-    "fileSize": 149998,
+    "fileSize": 153019,
     "status": 1,
     "language": "en",
     "authors": [
@@ -42,6 +42,6 @@
     "description": "YouTube provider",
     "url": "https://raw.githubusercontent.com/msujoy149/Drama-Verse/builds/youtube.cs3",
     "name": "youtube",
-    "jarHash": "sha256-b97f64b4ec47006f87cf102e52f0ed735e89cbacbf9229c68fe127d1523f76b2"
+    "jarHash": "sha256-518bc490cd881ab9509ef42670454f6cfe20146dd2dfaeb6d5949154159e4bcb"
   }
 ]
